@@ -1,0 +1,43 @@
+<html>
+<head><title>Relogios</title>
+<style>
+body{font-family:Arial;background:#eeeeee}
+#menu{background:black;color:white;padding:15px}
+#menu a{color:white;margin-right:20px}
+.relogio{background:white;width:250px;padding:20px;margin:10px;float:left;text-align:center}
+</style></head>
+<body>
+<div id="menu">
+<b>LOJA DE RELOGIOS</b>
+<a href="#">Inicio</a>
+<a href="#">Masculino</a>
+<a href="#">Feminino</a>
+<a href="#" onclick="carrinho()">Carrinho</a>
+<a href="#" onclick="login()">Login</a>
+</div>
+<h1>Relogios</h1>
+<div id="lista"></div>
+<script>
+var total = 0;
+var texto = "";
+for(var i=1;i<=9;i++){
+    var preco = 199 + i*20;
+    texto += "<div class='relogio'><h1>Relogio</h1><p>versão "+i+"</p><p>R$ "+preco+"</p><button onclick='comprar("+preco+")'>Comprar</button></div>";
+}
+document.getElementById("lista").innerHTML = texto;
+
+function comprar(preco){
+    total = total + preco;
+    alert("colocou no carrinho");
+}
+function carrinho(){
+    alert("total do carrinho: R$ " + total);
+}
+function login(){
+    var email = prompt("email:");
+    var senha = prompt("senha:");
+    if(email != "" && senha != "") alert("login feito");
+}
+</script>
+</body>
+</html>
