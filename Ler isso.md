@@ -1,17 +1,17 @@
-# Site de Relógios
+Site de Relógios
 
-Projeto desenvolvido em aula no curso de Desenvolvimento de Sistemas.
+Projeto desenvolvido em aula no curso de Desenvolvimento de Sistemas SENAI.
 
-## Sobre o projeto
+Sobre o projeto
 
 Site de uma loja de relógios, com listagem de produtos e banco de dados para guardar as informações dos relógios.
 
-## Arquivos
+arquivos
 
 - `05-site-relogios.html` — página do site (HTML)
 - `05-banco-relogios.sql` — script de criação do banco de dados (SQL)
 
-## Como testar
+Como testar
 
 1. Abra o arquivo `05-site-relogios.html` no navegador.
 2. Para o banco de dados, execute o script `05-banco-relogios.sql` no seu gerenciador de banco de dados.
